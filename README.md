@@ -11,7 +11,7 @@ I love CLI and tmux. ❤️
   <br />
   <img src="https://skillicons.dev/icons?theme=light&perline=8&i=mysql,postgres,graphql,docker,githubactions" alt="My Skills" />
   <br />
-  <img src="https://skillicons.dev/icons?theme=light&perline=8&i=vscode,vim,apple,windows" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?theme=light&perline=8&i=vscode,vim,neovim,apple,windows" alt="My Skills" />
 </div>
 
 ### 📊 my stats
