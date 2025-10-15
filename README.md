@@ -3,16 +3,26 @@ Hi, I'm a web developer. 🤝
 
 I love CLI and tmux. ❤️
 
-### 🌱 my skills
+### 🌱 My Skills
 <div>
-  <img src="https://skillicons.dev/icons?theme=light&perline=8&i=python,go,js,ts,html" alt="My Skills" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,go,js,ts,html" alt="My Skills" />
   <br />
-  <img src="https://skillicons.dev/icons?theme=light&perline=8&i=fastapi,django,vue,react,nextjs" alt="My Skills" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,django,vue,react,nextjs" alt="My Skills" />
   <br />
-  <img src="https://skillicons.dev/icons?theme=light&perline=8&i=mysql,postgres,graphql,docker,githubactions" alt="My Skills" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,postgres,graphql,docker,githubactions" alt="My Skills" />
   <br />
-  <img src="https://skillicons.dev/icons?theme=light&perline=8&i=vscode,vim,neovim,apple,windows" alt="My Skills" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=github,apple,wsl" />
 </div>
+
+### ❤️ Like
+<div>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=tmux,terminal" />
+  <br />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=vscode,vim,neovim,alacritty,dbeaver" alt="My Like" />
+  <br />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=arcbrowser,firefox,zen,obsidian" />
+</div>
+
 
 ### 📊 my stats
 <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; align-items: center; margin-top: 20px;">
