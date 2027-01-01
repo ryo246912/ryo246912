@@ -21,30 +21,30 @@
 <div align="center">
 
 **Languages**<br />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+<img src="assets/icons/python-dark.svg" width="48" height="48" alt="Python" />
+  <img src="assets/icons/golang.svg" width="48" height="48" alt="Go" />
+  <img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" />
+  <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" />
+  <img src="assets/icons/html.svg" width="48" height="48" alt="HTML" />
 
 **Frameworks**<br />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" />
+  <img src="assets/icons/django.svg" width="48" height="48" alt="Django" />
+  <img src="assets/icons/vuejs-dark.svg" width="48" height="48" alt="Vue" />
+  <img src="assets/icons/react-dark.svg" width="48" height="48" alt="React" />
+  <img src="assets/icons/nextjs-dark.svg" width="48" height="48" alt="Next.js" />
 
 **Data & Infra**<br />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="assets/icons/mysql-dark.svg" width="48" height="48" alt="MySQL" />
+  <img src="assets/icons/postgresql-dark.svg" width="48" height="48" alt="PostgreSQL" />
+  <img src="assets/icons/graphql-dark.svg" width="48" height="48" alt="GraphQL" />
+  <img src="assets/icons/docker-dark.svg" width="48" height="48" alt="Docker" />
+  <img src="assets/icons/githubactions-dark.svg" width="48" height="48" alt="GitHub Actions" />
 
 **Platforms**<br />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Apple-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple" />
-  <img src="https://img.shields.io/badge/WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="WSL" />
+<img src="assets/icons/github-dark.svg" width="48" height="48" alt="GitHub" />
+  <img src="assets/icons/apple-dark.svg" width="48" height="48" alt="Apple" />
+  <img src="assets/icons/wsl-dark.svg" width="48" height="48" alt="WSL" />
 
 </div>
 
@@ -53,21 +53,21 @@
 <div align="center">
 
 **Terminal**<br />
-<img src="https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white" alt="tmux" />
-  <img src="https://img.shields.io/badge/Terminal-4D4D4D?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Terminal" />
+<img src="assets/icons/tmux-dark.svg" width="48" height="48" alt="tmux" />
+  <img src="assets/icons/terminal-dark.svg" width="48" height="48" alt="Terminal" />
 
 **Editors & Tools**<br />
-<img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VSCode" />
-  <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim" />
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim" />
-  <img src="https://img.shields.io/badge/Alacritty-F46D01?style=for-the-badge&logo=alacritty&logoColor=white" alt="Alacritty" />
-  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
+<img src="assets/icons/vscode-dark.svg" width="48" height="48" alt="VSCode" />
+  <img src="assets/icons/vim-dark.svg" width="48" height="48" alt="Vim" />
+  <img src="assets/icons/neovim-dark.svg" width="48" height="48" alt="Neovim" />
+  <img src="assets/icons/alacritty-dark.svg" width="48" height="48" alt="Alacritty" />
+  <img src="assets/icons/dbeaver-dark.svg" width="48" height="48" alt="DBeaver" />
 
 **Browsers & Notes**<br />
-<img src="https://img.shields.io/badge/Arc-FCBFBD?style=for-the-badge&logo=arc&logoColor=black" alt="Arc" />
-  <img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox" />
-  <img src="https://img.shields.io/badge/Zen-000000?style=for-the-badge&logo=zenbrowser&logoColor=white" alt="Zen" />
-  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
+<img src="assets/icons/arcbrowser-dark.svg" width="48" height="48" alt="Arc" />
+  <img src="assets/icons/firefox-dark.svg" width="48" height="48" alt="Firefox" />
+  <img src="assets/icons/zen-dark.svg" width="48" height="48" alt="Zen" />
+  <img src="assets/icons/obsidian-dark.svg" width="48" height="48" alt="Obsidian" />
 
 </div>
 
