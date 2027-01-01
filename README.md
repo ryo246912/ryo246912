@@ -61,6 +61,7 @@
 
 **Terminal**<br />
 <img src="assets/icons/ghostty-dark.svg" width="48" height="48" alt="Ghostty" />
+<img src="assets/icons/alacritty-dark.svg" width="48" height="48" alt="Alacritty" />
 <img src="assets/icons/tmux-dark.svg" width="48" height="48" alt="tmux" />
   <img src="assets/icons/terminal-dark.svg" width="48" height="48" alt="Terminal" />
 
@@ -68,7 +69,6 @@
 <img src="assets/icons/vscode-dark.svg" width="48" height="48" alt="VSCode" />
   <img src="assets/icons/vim-dark.svg" width="48" height="48" alt="Vim" />
   <img src="assets/icons/neovim-dark.svg" width="48" height="48" alt="Neovim" />
-  <img src="assets/icons/alacritty-dark.svg" width="48" height="48" alt="Alacritty" />
   <img src="assets/icons/dbeaver-dark.svg" width="48" height="48" alt="DBeaver" />
 
 **Browsers & Notes**<br />
