@@ -52,7 +52,14 @@
 
 <div align="center">
 
+**AI Agents**<br />
+<img src="assets/icons/claudecode-dark.svg" width="48" height="48" alt="Claude Code" />
+<img src="assets/icons/codex-dark.svg" width="48" height="48" alt="Codex" />
+<img src="assets/icons/t3-dark.svg" width="48" height="48" alt="T3 Code" />
+<img src="assets/icons/docker-dark.svg" width="48" height="48" alt="Docker Sandboxes" />
+
 **Terminal**<br />
+<img src="assets/icons/ghostty-dark.svg" width="48" height="48" alt="Ghostty" />
 <img src="assets/icons/tmux-dark.svg" width="48" height="48" alt="tmux" />
   <img src="assets/icons/terminal-dark.svg" width="48" height="48" alt="Terminal" />
 
