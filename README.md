@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hi%2C%20I'm%20ryo.&fontSize=48" width="100%" alt="Hi, I'm ryo." />
 
-**Developer Experience Tinkerer 🤝 — I love CLI and tmux ❤️**
+**Web developer 🤝 — I love CLI and tmux ❤️**
 
 </div>
 
