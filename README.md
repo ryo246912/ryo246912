@@ -71,6 +71,7 @@
   <img src="assets/icons/dbeaver-dark.svg" width="48" height="48" alt="DBeaver" />
 
 **Browsers & Notes**<br />
+<img src="assets/icons/yab-dark.png" width="48" height="48" alt="Yab" />
 <img src="assets/icons/arcbrowser-dark.svg" width="48" height="48" alt="Arc" />
   <img src="assets/icons/firefox-dark.svg" width="48" height="48" alt="Firefox" />
   <img src="assets/icons/zen-dark.svg" width="48" height="48" alt="Zen" />
